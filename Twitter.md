@@ -1,0 +1,1 @@
+Auf Twitter muss alles niedergeschrieben werden.
